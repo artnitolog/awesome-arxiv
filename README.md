@@ -30,6 +30,7 @@ A curated list of tools, libraries, datasets and resources for discovering, read
 - **[ResearchRabbit](https://www.researchrabbit.ai/)** — a research tool "Spotify for papers" designed to build collections, get algorithmic digests, and explore interactive citation/author graphs.
 - **[Semantic Scholar](https://www.semanticscholar.org/)** — a free research tool for navigating in scientific literature. It allows to search and analyze over 200M scholarly papers across various disciplines, including computer science, neuroscience, and biomedicine.
 - **[searchthearXiv](https://github.com/augustwester/searchthearxiv)** — a semantic search engine designed to help users explore over 300k machine learning papers from arXiv using natural language queries or by inputting an arXiv link to find similar papers.
+- **[World Models Atlas](https://worldmodelsatlas.site/driving-world-models-resources)** — a reading guide to five driving world model papers and three dataset papers on arXiv, grouped by research task with links to the original abstracts.
 
 ## Notifications & Recommenders
 
